@@ -15,7 +15,7 @@
   <img src="https://cdn.simpleicons.org/pythonanywhere/1D9FD7" alt="PythonAnywhere" width="40" height="40" />
 </p>
 
-Live Demo: https://suguna.pythonanywhere.com  
+Deployed on PythonAnywhere.  
 Built by Group 12, University of North Texas — 7 members. Suguna Garmidi was Scrum Master.
 
 </div>
@@ -112,15 +112,14 @@ Tale-Tuners-Group-12/
    ```
 4. Open the signup page, create an account, log in, and pick a genre.
 
-Try the live app at `https://suguna.pythonanywhere.com` — sign up, log in, and pick Fantasy to see *Alice's Adventures in Wonderland* and *The Wonderful Wizard of Oz*.
+Once running, sign up, log in, and pick Fantasy to see *Alice's Adventures in Wonderland* and *The Wonderful Wizard of Oz*.
 
 ## Roadmap
 
 Planned, not in this code yet: a favorites folder, a sleep timer, and story suggestions. Those were part of the original project vision and presentation.
 
-**Known limitation:** the app has no page at its root address, so the entry point is login.
-
 ## Author
 
-Suguna Garmidi — Data Analytics Engineer, Scrum Master for Group 12
-Portfolio: `https://sugunagar.github.io`
+Suguna Garmidi — Data Analyst / BI Analyst, Scrum Master for Group 12
+Portfolio: https://glistening-pure-space-folio.base44.app/
+LinkedIn: https://www.linkedin.com/in/s6g7
